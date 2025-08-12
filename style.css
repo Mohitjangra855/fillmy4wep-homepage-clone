@@ -1,0 +1,247 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: verdana, "comic sans ms", Helvetica, sans-serif;;
+}
+.main{
+    background-color: #dde7f1;
+}
+.poster{
+    background-image: url("https://i.ibb.co/2PVbzy2/i-converter-com-1-0-png.webp");
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    width: calc(100% - 6rem );
+    height: 10vh;
+    margin: 0rem 3rem;
+
+}
+.input{
+ background-color: #006699;
+ text-align: center;
+ border: 1px dashed white;
+}
+.input input,button{
+margin: 0.2rem;
+}
+.name{
+    text-align: center;
+    background-color: #eeeeee;
+    color:#0066a4;
+    border: 1px solid #aabbcc;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 0.8rem;
+    padding: 0.5rem 0;
+
+}
+.name:hover{
+ text-decoration: underline;
+ text-decoration-color: #0066a4;
+}
+.telegram{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    
+}
+.telegram button:nth-child(1){
+    background-color: black;
+    color: white;
+    border-radius: 5px;
+    padding: 0.5rem 1rem;
+    font-size: 1.2rem;
+    border: none;
+}
+.telegram button:nth-child(2){
+    background-color: #1e90ff;
+    color: white;
+    border-radius: 0.65rem;
+    font-size: 0.8rem;
+    padding: 0.3rem 0.6rem;
+    border: none;
+    margin-top: -0.60rem;
+
+}
+.top{
+    color: #006699;
+    font-weight: 600;
+    background-color: #dde7f1;
+    text-align: center;
+    padding: 0.6rem 0;
+    margin-top: -0.1rem;
+    border: 1px solid #aabbcc;
+}
+.nav-img{
+  text-align: center;
+}
+.movies img{
+
+    width: 60px;
+    height: 60px;
+    padding: 3px;
+    border-right: 2px solid #f3f4ee;
+ 
+}
+.movies{
+    display: flex;
+    align-items: center;
+ font-size: 0.9rem;
+    gap: 0.3rem;
+    color:#1e90ff ;
+padding-left: 5px;
+   border-left: 5px solid #efefee;
+   border-bottom: 5px solid #efefee;
+   border-top: 1px solid #cccccc;
+   
+}
+.movies h4:hover{
+    text-decoration: underline;
+    cursor: pointer;
+}
+.movies h6{
+background-color: #0000cc ;
+color: white;
+width: fit-content;
+padding: 3px 5px;
+border-radius: 10px;
+
+}
+
+.next{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1rem 0;
+}
+.next button{
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 8px 15px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.5rem;
+}
+body>h2{
+    width: 100%;
+    text-align: center;
+    background-color: #eeeeee;
+    color:#0066a4;
+    border: 1px solid #aabbcc;
+    padding: 0.5rem 0;
+}
+.folder{
+ 
+ color:#0066a4;
+ border: 1px solid #aabbcc;
+ padding: 1rem ;
+ font-size: 1.5rem;
+
+}
+.folder:hover{
+    text-decoration: underline;
+    cursor: pointer;
+}
+.folder>i{
+    color: #ffca28;
+    margin-right: 3px;
+    font-size: 2rem;
+}
+.tags{
+    background-color: #eeeeee;
+
+}
+.tags>p{
+    display: inline;
+    color: green;
+}
+.dmca{
+    background-color: #eeeeee;
+    border-top: 1px solid #aabbcc;
+    border-bottom: 1px solid #aabbcc;
+    color: #0066a4;
+    font-size: 1.5rem;
+    text-align: center;
+    font-weight: 600;
+    padding: 0.5rem 0;
+    cursor: pointer;
+
+
+}
+.footer{
+    background-color: #eeeeee;
+    color: #000000;
+    text-align: center;
+    font-weight: 600;
+    padding: 0.5rem 0;
+    
+}
+.footer p {
+    margin-top: 0.6rem;
+    border-top:1px solid #aabbcc;
+    border-bottom:1px solid #aabbcc;
+    padding: 0.4rem 0;
+    width: 100%;
+    display: inline-block;
+}
+.footer>p>span{
+    color: #0066a4;
+    cursor: pointer;
+}
+.footer>p>span:hover{
+   text-decoration: underline;
+}
+.footer-btn{
+   display: flex;
+    flex-direction: column;
+    align-items: center;
+margin-bottom: 1rem;
+line-height: 2rem;
+    
+}
+.footer-btn button{
+    width: fit-content;
+    border: none;
+    background-color: red;
+    color: white;
+    font-size: 2rem;
+    padding: .5rem 1rem;
+    font-weight: 600;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+}
+.footer-btn a{
+    color: #0066a4;
+    cursor: pointer;
+    font-size: 1.5rem;
+    text-decoration: none;
+}
+.footer-btn a:hover{
+    text-decoration: underline;
+}
+@media (max-width:500px) {
+    html{
+        font-size: 11px;
+    }
+    .next button{
+        font-size: 1rem;
+    }
+    .body>h2{
+        font-size: 1rem;
+    }
+    .folder,.folder>i{
+        font-size: 1.3rem;
+        
+    }
+    .dmca{
+        font-size: 1rem;
+
+    }
+    .footer-btn button{
+        font-size: 1rem;
+    }
+    .footer-btn a{
+        font-size: 1rem;
+    }
+}
